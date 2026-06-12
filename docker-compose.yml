@@ -1,0 +1,28 @@
+services:
+  app:
+    build: .
+    command: uvicorn app.main:app --host 0.0.0.0 --port 8000 --reload
+    env_file:
+      - .env
+    ports:
+      - "8000:8000"
+    volumes:
+      - .:/code
+    working_dir: /code
+    networks:
+      - transformation_platform
+
+  worker:
+    build: .
+    command: celery -A app.celery_app.celery_app worker --loglevel=info --queues=default,csv_processing,xml_processing,json_processing,edi_processing,db_processing,manual_review,dead_letter
+    env_file:
+      - .env
+    volumes:
+      - .:/code
+    working_dir: /code
+    networks:
+      - transformation_platform
+
+networks:
+  transformation_platform:
+    driver: bridge

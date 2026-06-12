@@ -1,0 +1,10 @@
+.env
+__pycache__/
+*.pyc
+.pytest_cache/
+alembic/versions/*.py
+!alembic/versions/__init__.py
+dist/
+*.egg-info/
+.venv/
+venv/
