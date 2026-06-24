@@ -36,8 +36,6 @@ class BaseTransformationTask(Task):
 
     def on_success(self, retval: Any, task_id: str, args: tuple, kwargs: dict) -> None:
         execution_id = kwargs.get("execution_id")
-        if execution_id:
-            asyncio.run(self._mark_completed(execution_id))
         logger.info("Task completed", extra={"task_id": task_id, "execution_id": execution_id})
 
     async def _record_failure(

@@ -9,8 +9,15 @@ celery_app = Celery(
     "transformation_platform",
     broker=settings.broker_url,
     backend=settings.result_backend_url,
-    include=["app.tasks.base"],
+    include=["app.tasks.base", "app.tasks.detection_tasks", "app.tasks.mapping_tasks", "app.tasks.transform_tasks", "app.tasks.delivery_tasks"],
 )
+
+celery_app.conf.beat_schedule = {
+    "cleanup-old-outputs-daily": {
+        "task": "app.tasks.delivery_tasks.cleanup_old_outputs",
+        "schedule": 86400.0,
+    }
+}
 
 celery_app.conf.update(
     task_serializer="json",

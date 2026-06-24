@@ -17,6 +17,18 @@ class Settings(BaseSettings):
     confidence_threshold: float = Field(0.85, alias="CONFIDENCE_THRESHOLD")
     max_retries: int = Field(3, alias="MAX_RETRIES")
     cors_origins: str = Field("", alias="CORS_ORIGINS")
+    intake_folder: str = Field("./intake_files", alias="INTAKE_FOLDER")
+    max_file_size_mb: int = Field(100, alias="MAX_FILE_SIZE_MB")
+    supported_formats: str = Field("csv,json,xml,xlsx,edi,fixed_width,sqlite,ptc_db", alias="SUPPORTED_FORMATS")
+    anthropic_api_key: str | None = Field(None, alias="ANTHROPIC_API_KEY")
+    cohere_api_key: str | None = Field(None, alias="COHERE_API_KEY")
+    output_folder: str = Field("./output_files", alias="OUTPUT_FOLDER")
+    compress_threshold_mb: float = Field(10.0, alias="COMPRESS_THRESHOLD_MB")
+    file_retention_days: int = Field(7, alias="FILE_RETENTION_DAYS")
+    claude_model: str = Field("claude-sonnet-4-6", alias="CLAUDE_MODEL")
+    claude_max_tokens: int = Field(4096, alias="CLAUDE_MAX_TOKENS")
+    cohere_model: str = Field("command-a-03-2025", alias="COHERE_MODEL")
+    mapping_cache_ttl_hours: int = Field(24, alias="MAPPING_CACHE_TTL_HOURS")
 
     model_config = SettingsConfigDict(env_file=".env", env_file_encoding="utf-8", extra="ignore")
 
@@ -49,7 +61,14 @@ class Settings(BaseSettings):
 
     @property
     def cors_origin_list(self) -> list[str]:
-        return [item.strip() for item in self.cors_origins.split(",") if item.strip()]
+        origins = [item.strip() for item in self.cors_origins.split(",") if item.strip()]
+        if "http://localhost:5173" not in origins:
+            origins.append("http://localhost:5173")
+        return origins
+
+    @property
+    def supported_format_list(self) -> list[str]:
+        return [item.strip() for item in self.supported_formats.split(",") if item.strip()]
 
 
 @lru_cache

@@ -1,0 +1,95 @@
+<MOVE_SEG>
+   <CLOSE_DTE>20260609054023</CLOSE_DTE>
+   <WH_ID>102</WH_ID>
+   <CARCOD>RYDR</CARCOD>
+   <CAR_MOVE_ID>ILT031060926</CAR_MOVE_ID>
+   <MOVE_DOCNUM>ILT031060926</MOVE_DOCNUM>
+   <STOP_SEG>
+      <UC_DELIVERY_SEQ>1</UC_DELIVERY_SEQ>
+      <ADDR_NAM>BEACON BUILDING PRODUCTS 208</ADDR_NAM>
+      <ADDR_LN1>2428 REEVE RD</ADDR_LN1>
+      <ADDR_LN2></ADDR_LN2>
+      <ADRCTY>JOLIET</ADRCTY>
+      <ATT_NAM></ATT_NAM>
+      <ATT_TEL>815-741-4777</ATT_TEL>
+      <ADRSTC>IL</ADRSTC>
+      <ADRPSZ>60436</ADRPSZ>
+      <SHIPMENT_SEG>
+         <EARLY_DEV_DT>20260609090000</EARLY_DEV_DT>
+         <SHIPMENT_ORDER>
+            <CPONUM>0104-RT20265</CPONUM>
+            <DLVNUM>5092019</DLVNUM>
+            <SHIPMENT_LINE_SEG>
+               <ORDNUM>1260272</ORDNUM>
+               <SALES_ORD_NUM>SO</SALES_ORD_NUM>
+               <PART_NUM>1260272.1</PART_NUM>
+               <SHP_QTY>1</SHP_QTY>
+               <STKUOM>EA</STKUOM>
+               <LOAD_DETAIL_SEG>
+                  <SUBNUM>102-5637900200</SUBNUM>
+                  <UNTQTY>1</UNTQTY>
+                  <ORDNUM>1260272</ORDNUM>
+                  <ORDLIN>1</ORDLIN>
+                  <PRTDSC>Contractor Picture Window 45x24.75: White, ProSolar</PRTDSC>
+               </LOAD_DETAIL_SEG>
+            </SHIPMENT_LINE_SEG>
+            <SHIPMENT_LINE_SEG>
+               <ORDNUM>1260272</ORDNUM>
+               <SALES_ORD_NUM>SO</SALES_ORD_NUM>
+               <PART_NUM>1260272.2</PART_NUM>
+               <SHP_QTY>1</SHP_QTY>
+               <STKUOM>EA</STKUOM>
+               <LOAD_DETAIL_SEG>
+                  <SUBNUM>102-5637900300</SUBNUM>
+                  <UNTQTY>1</UNTQTY>
+                  <ORDNUM>1260272</ORDNUM>
+                  <ORDLIN>2</ORDLIN>
+                  <PRTDSC>Contractor Picture Window 45x24.75: White, ProSolar</PRTDSC>
+               </LOAD_DETAIL_SEG>
+            </SHIPMENT_LINE_SEG>
+            <SHIPMENT_LINE_SEG>
+               <ORDNUM>1260272</ORDNUM>
+               <SALES_ORD_NUM>SO</SALES_ORD_NUM>
+               <PART_NUM>1260272.3</PART_NUM>
+               <SHP_QTY>1</SHP_QTY>
+               <STKUOM>EA</STKUOM>
+               <LOAD_DETAIL_SEG>
+                  <SUBNUM>102-2026000001956089</SUBNUM>
+                  <UNTQTY>1</UNTQTY>
+                  <ORDNUM>1260272</ORDNUM>
+                  <ORDLIN>3</ORDLIN>
+                  <PRTDSC>H-Mullion - Ft/No Geos/V346A(SM10179) WH</PRTDSC>
+               </LOAD_DETAIL_SEG>
+            </SHIPMENT_LINE_SEG>
+            <SHIPMENT_LINE_SEG>
+               <ORDNUM>1260272</ORDNUM>
+               <SALES_ORD_NUM>SO</SALES_ORD_NUM>
+               <PART_NUM>1260272.4</PART_NUM>
+               <SHP_QTY>1</SHP_QTY>
+               <STKUOM>EA</STKUOM>
+               <LOAD_DETAIL_SEG>
+                  <SUBNUM>102-5637900400</SUBNUM>
+                  <UNTQTY>1</UNTQTY>
+                  <ORDNUM>1260272</ORDNUM>
+                  <ORDLIN>4</ORDLIN>
+                  <PRTDSC>ProFinish Builder Triple Slider Center Glass Only 28.13x20.75: ProSolar, Tempered, Intercept</PRTDSC>
+               </LOAD_DETAIL_SEG>
+            </SHIPMENT_LINE_SEG>
+            <SHIPMENT_LINE_SEG>
+               <ORDNUM>1260272</ORDNUM>
+               <SALES_ORD_NUM>SO</SALES_ORD_NUM>
+               <PART_NUM>1260272.5</PART_NUM>
+               <SHP_QTY>1</SHP_QTY>
+               <STKUOM>EA</STKUOM>
+               <LOAD_DETAIL_SEG>
+                  <SUBNUM>102-5637900500</SUBNUM>
+                  <UNTQTY>1</UNTQTY>
+                  <ORDNUM>1260272</ORDNUM>
+                  <ORDLIN>5</ORDLIN>
+                  <PRTDSC>ProFinish Builder Picture Window Glass Only 55.88x20.63: ProSolar, Intercept</PRTDSC>
+               </LOAD_DETAIL_SEG>
+            </SHIPMENT_LINE_SEG>
+         </SHIPMENT_ORDER>
+      </SHIPMENT_SEG>
+   </STOP_SEG>
+</MOVE_SEG>

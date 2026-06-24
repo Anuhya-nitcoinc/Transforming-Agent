@@ -1,0 +1,10 @@
+<orders>
+  <order>
+    <id>1</id>
+    <email>ada@example.com</email>
+  </order>
+  <order>
+    <id>2</id>
+    <email>grace@example.com</email>
+  </order>
+</orders>
